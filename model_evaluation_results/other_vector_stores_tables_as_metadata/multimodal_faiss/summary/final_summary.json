@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "config_name": "multimodal_faiss_simple_k5",
+      "metrics": {
+        "faithfulness": {
+          "mean": 0.8937908496732027,
+          "std": 0.26214161827522453
+        },
+        "answer_relevancy": {
+          "mean": 0.8501009286549803,
+          "std": 0.1564927500042557
+        },
+        "context_recall": {
+          "mean": 0.7647058823529411,
+          "std": 0.41259147962028786
+        }
+      },
+      "status": "success"
+    }
+  ],
+  "failed": []
+}

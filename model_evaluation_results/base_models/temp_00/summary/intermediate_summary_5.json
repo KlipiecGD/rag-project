@@ -1,0 +1,37 @@
+[
+  {
+    "id": 5,
+    "config_name": "config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "RerankerRetriever",
+    "final_k": 5,
+    "initial_k": 20,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=20, final_k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9607843137254901,
+        "std": 0.17912443020795968,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7456186768892115,
+        "std": 0.3160411475372216,
+        "min": 0.0,
+        "max": 0.919362597720229
+      },
+      "context_recall": {
+        "mean": 0.7205882352941176,
+        "std": 0.4297845914047088,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251123_113212/vector_stores/config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251124_141906/evaluation_scores/config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5_scores.jsonl",
+    "status": "success"
+  }
+]

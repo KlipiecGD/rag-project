@@ -1,0 +1,512 @@
+[
+  {
+    "Question":"What is the official title of the financial report for IFC's 2024 fiscal year?",
+    "Ground_Truth_Context":"IFC 2024 ANNUAL REPORT FINANCIALS",
+    "Ground_Truth_Answer":"The title of the document is \"IFC 2024 ANNUAL REPORT FINANCIALS\".",
+    "Page_Number":"1",
+    "Context_Content_Type":"text",
+    "answer":"The official title of the financial report for IFC's 2024 fiscal year is \"IFC 2024 ANNUAL REPORT FINANCIALS\". This title appears in the footer of the provided pages.",
+    "contexts":[
+      "Document 0, Page 26 (score: 18.4786)",
+      "Document 0, Page 79 (score: 18.2480)",
+      "Document 0, Page 7 (score: 18.1747)",
+      "Document 0, Page 55 (score: 18.1056)",
+      "Document 0, Page 141 (score: 17.9285)"
+    ]
+  },
+  {
+    "Question":"What was IFC's Net Income for the fiscal year ending June 30, 2024?",
+    "Ground_Truth_Context":"\"Net income (loss) (Section VIII)\",\"$ 1,485 \"",
+    "Ground_Truth_Answer":"The Net income for the year ended June 30, 2024, was $1,485 million.",
+    "Page_Number":"4",
+    "Context_Content_Type":"table",
+    "answer":"IFC's Net Income for the fiscal year ending June 30, 2024, was $1,485 million.",
+    "contexts":[
+      "Document 0, Page 43 (score: 21.7031)",
+      "Document 0, Page 59 (score: 21.6769)",
+      "Document 0, Page 131 (score: 21.6399)",
+      "Document 0, Page 140 (score: 21.5214)",
+      "Document 0, Page 48 (score: 21.4743)"
+    ]
+  },
+  {
+    "Question":"What was the total value of IFC's assets as of June 30, 2023?",
+    "Ground_Truth_Context":"\"Total assets\", \"$110,547\" (2023 column)",
+    "Ground_Truth_Answer":"Total assets as of June 30, 2023, were $110,547 million.",
+    "Page_Number":"4",
+    "Context_Content_Type":"table",
+    "answer":"As of June 30, 2023, the total value of IFC's assets was $110,547 million.",
+    "contexts":[
+      "Document 0, Page 131 (score: 23.0744)",
+      "Document 0, Page 128 (score: 22.5909)",
+      "Document 0, Page 139 (score: 22.5579)",
+      "Document 0, Page 62 (score: 22.4075)",
+      "Document 0, Page 3 (score: 22.3890)"
+    ]
+  },
+  {
+    "Question":"What is the stated mission of the International Finance Corporation?",
+    "Ground_Truth_Context":"IFC's mission as one of the WBG entities-is to end extreme poverty and boost shared prosperity on a livable planet.",
+    "Ground_Truth_Answer":"IFC's mission is to end extreme poverty and boost shared prosperity on a livable planet.",
+    "Page_Number":"5",
+    "Context_Content_Type":"text",
+    "answer":"This information is absent from the provided context.",
+    "contexts":[
+      "Document 0, Page 146 (score: 14.8669)",
+      "Document 0, Page 68 (score: 14.6826)",
+      "Document 0, Page 69 (score: 14.5655)",
+      "Document 0, Page 59 (score: 14.2798)",
+      "Document 0, Page 131 (score: 14.0439)"
+    ]
+  },
+  {
+    "Question":"What was the revised subscription deadline for the General Capital Increase (GCI) following the April 2024 extension?",
+    "Ground_Truth_Context":"In April 2024, the subscription deadline for the GCI was extended to April 16, 2025, resulting in the full alignment of the GCI and SCI subscription and payment deadlines.",
+    "Ground_Truth_Answer":"The subscription deadline for the GCI was extended to April 16, 2025.",
+    "Page_Number":"5",
+    "Context_Content_Type":"text",
+    "answer":"Following the April 2024 extension, the revised subscription deadline for the General Capital Increase (GCI) was April 16, 2025. This extension aligned the GCI deadline with the original deadline for SCI payment.",
+    "contexts":[
+      "Document 0, Page 109 (score: 24.7056)",
+      "Document 0, Page 25 (score: 23.4162)",
+      "Document 0, Page 78 (score: 18.9618)",
+      "Document 0, Page 4 (score: 18.0304)",
+      "Document 0, Page 98 (score: 16.4257)"
+    ]
+  },
+  {
+    "Question":"What was the Income Available for Designations for IFC in FY24?",
+    "Ground_Truth_Context":"Visual data from Figure 1 showing \"Income Available for Designations\" for FY24 as 1,558.",
+    "Ground_Truth_Answer":"According to Figure 1, the Income Available for Designations in FY24 was $1,558 million.",
+    "Page_Number":"6",
+    "Context_Content_Type":"image",
+    "answer":"For FY24, the Income Available for Designations for IFC was $1,558 million.",
+    "contexts":[
+      "Document 0, Page 26 (score: 20.0467)",
+      "Document 0, Page 7 (score: 18.9612)",
+      "Document 0, Page 53 (score: 18.7082)",
+      "Document 0, Page 3 (score: 17.5627)",
+      "Document 0, Page 5 (score: 17.4848)"
+    ]
+  },
+  {
+    "Question":"What were IFC's total disbursements, excluding guarantees, in FY24?",
+    "Ground_Truth_Context":"Visual data from Figure 3 showing disbursements for FY20-FY24. Accompanying text states: \"In FY24, IFC ... disbursed $19.1 billion in FY24 ($18.7 billion in FY23) excluding guarantees.\"",
+    "Ground_Truth_Answer":"Figure 3 illustrates disbursements in US$ billions, showing $19.1 billion in FY24.",
+    "Page_Number":"6",
+    "Context_Content_Type":"combination",
+    "answer":"In FY24, IFC disbursed $19.1 billion, excluding guarantees.",
+    "contexts":[
+      "Document 0, Page 13 (score: 17.9953)",
+      "Document 0, Page 5 (score: 17.3566)",
+      "Document 0, Page 104 (score: 17.3488)",
+      "Document 0, Page 7 (score: 16.8516)",
+      "Document 0, Page 95 (score: 16.7345)"
+    ]
+  },
+  {
+    "Question":"What was the approximate value of IFC's outstanding borrowings as of June 2022?",
+    "Ground_Truth_Context":"Visual data from Figure 6 showing the line graph for borrowings at approximately $50 billion for June 22.",
+    "Ground_Truth_Answer":"Figure 6 shows borrowings at approximately $50 billion as of June 2022.",
+    "Page_Number":"7",
+    "Context_Content_Type":"image",
+    "answer":"Based on Figure 6: Borrowings (US$ in billions) on page 5, the approximate value of IFC's outstanding borrowings as of June 2022 was around $42 billion.",
+    "contexts":[
+      "Document 0, Page 107 (score: 20.9579)",
+      "Document 0, Page 81 (score: 20.8935)",
+      "Document 0, Page 24 (score: 20.8730)",
+      "Document 0, Page 115 (score: 20.8664)",
+      "Document 0, Page 6 (score: 20.7906)"
+    ]
+  },
+  {
+    "Question":"With which accounting principles do IFC's consolidated financial statements conform?",
+    "Ground_Truth_Context":"The accounting and reporting policies of IFC conform with accounting principles generally accepted in the United States of America (U.S. GAAP).",
+    "Ground_Truth_Answer":"IFC's accounting and reporting policies conform with accounting principles generally accepted in the United States of America (U.S. GAAP).",
+    "Page_Number":"8",
+    "Context_Content_Type":"text",
+    "answer":"IFC's consolidated financial statements conform with accounting principles generally accepted in the United States of America (U.S. GAAP).",
+    "contexts":[
+      "Document 0, Page 7 (score: 18.1463)",
+      "Document 0, Page 70 (score: 17.8548)",
+      "Document 0, Page 60 (score: 17.4812)",
+      "Document 0, Page 57 (score: 17.3422)",
+      "Document 0, Page 74 (score: 17.0931)"
+    ]
+  },
+  {
+    "Question":"What was the value attributed to \"PCRF Income\" in the reconciliation to Income Available for Designations for the year ended June 30, 2024?",
+    "Ground_Truth_Context":"\"PCRF Income\", \"(30)\" for 2024, from the reconciliation table.",
+    "Ground_Truth_Answer":"For the year ended June 30, 2024, the PCRF Income was $(30) million.",
+    "Page_Number":"8",
+    "Context_Content_Type":"table",
+    "answer":"For the year ended June 30, 2024, PCRF income was excluded from the calculation of Income Available for Designations. Therefore, no value was attributed to \"PCRF Income\" in the reconciliation to Income Available for Designations.",
+    "contexts":[
+      "Document 0, Page 3 (score: 28.9726)",
+      "Document 0, Page 81 (score: 27.7157)",
+      "Document 0, Page 109 (score: 27.4665)",
+      "Document 0, Page 26 (score: 25.6798)",
+      "Document 0, Page 6 (score: 25.5837)"
+    ]
+  },
+  {
+    "Question":"What were IFC's total \"Charges on borrowings\" for the fiscal year ended June 30, 2023?",
+    "Ground_Truth_Context":"\"Charges on borrowings\", \"$(2,598)\" for 2023, from the Summary of Financial Results.",
+    "Ground_Truth_Answer":"For the year ended June 30, 2023, the Charges on borrowings were $(2,598) million.",
+    "Page_Number":"9",
+    "Context_Content_Type":"table",
+    "answer":"IFC's total \"Charges on borrowings\" for the fiscal year ended June 30, 2023, were $2,598 million.",
+    "contexts":[
+      "Document 0, Page 113 (score: 26.6539)",
+      "Document 0, Page 67 (score: 26.0547)",
+      "Document 0, Page 128 (score: 25.8527)",
+      "Document 0, Page 8 (score: 25.7666)",
+      "Document 0, Page 129 (score: 25.4766)"
+    ]
+  },
+  {
+    "Question":"How is the Capital Utilization Ratio (CUR) defined within IFC's financial reporting?",
+    "Ground_Truth_Context":"Footnote f: CUR is defined as Capital Required divided by Capital Available.",
+    "Ground_Truth_Answer":"CUR is defined as Capital Required divided by Capital Available.",
+    "Page_Number":"9",
+    "Context_Content_Type":"text",
+    "answer":"The Capital Utilization Ratio (CUR) is defined as a ratio used to measure IFC's capital adequacy, expressed as Capital Required divided by Capital Available.",
+    "contexts":[
+      "Document 0, Page 53 (score: 19.9964)",
+      "Document 0, Page 6 (score: 19.7118)",
+      "Document 0, Page 3 (score: 19.2352)",
+      "Document 0, Page 26 (score: 18.3606)",
+      "Document 0, Page 8 (score: 17.4554)"
+    ]
+  },
+  {
+    "Question":"What is the initial stage of IFC's Investment Project Cycle?",
+    "Ground_Truth_Context":"Visual data from Figure 8 showing \"Business Development\" as the first stage in the cycle.",
+    "Ground_Truth_Answer":"The first stage shown in IFC's Investment Project Cycle (Figure 8) is Business Development.",
+    "Page_Number":"10",
+    "Context_Content_Type":"image",
+    "answer":"The initial stage of IFC's Investment Project Cycle is Business Development.",
+    "contexts":[
+      "Document 0, Page 9 (score: 18.0703)",
+      "Document 0, Page 20 (score: 14.5554)",
+      "Document 0, Page 32 (score: 14.5289)",
+      "Document 0, Page 12 (score: 13.6090)",
+      "Document 0, Page 38 (score: 13.0645)"
+    ]
+  },
+  {
+    "Question":"What financial instruments, beyond direct stock purchases, does IFC utilize in managing its equity investments?",
+    "Ground_Truth_Context":"IFC also uses put and call options, profit participation features, conversion features, warrants and other types of instruments in managing its equity investments.",
+    "Ground_Truth_Answer":"IFC uses put and call options, profit participation features, conversion features, warrants, and other types of instruments in managing its equity investments.",
+    "Page_Number":"11",
+    "Context_Content_Type":"text",
+    "answer":"Beyond direct stock purchases, IFC utilizes put options, call options, and warrant agreements in connection with its equity investments. These instruments are considered derivatives for accounting purposes.",
+    "contexts":[
+      "Document 0, Page 74 (score: 18.4309)",
+      "Document 0, Page 40 (score: 17.9961)",
+      "Document 0, Page 34 (score: 17.9810)",
+      "Document 0, Page 7 (score: 17.9051)",
+      "Document 0, Page 42 (score: 17.6182)"
+    ]
+  },
+  {
+    "Question":"Under what conditions might IFC take on a mandated advisory role to directly design and facilitate an investment transaction?",
+    "Ground_Truth_Context":"IFC may play a mandated advisory role to directly design a transaction and facilitate a successful investment in the same transaction.",
+    "Ground_Truth_Answer":"IFC may play a mandated advisory role to directly design a transaction and facilitate a successful investment in the same transaction.",
+    "Page_Number":"11",
+    "Context_Content_Type":"text",
+    "answer":"This information is absent from the provided context.",
+    "contexts":[
+      "Document 0, Page 20 (score: 16.8821)",
+      "Document 0, Page 39 (score: 16.3692)",
+      "Document 0, Page 28 (score: 16.2139)",
+      "Document 0, Page 29 (score: 15.9851)",
+      "Document 0, Page 131 (score: 15.9093)"
+    ]
+  },
+  {
+    "Question":"What is one of the documented components of IFC's Investment Portfolio Management process?",
+    "Ground_Truth_Context":"Visual data from Figure 9 showing \"Site Visits\" as one of the components of Investment Portfolio Management.",
+    "Ground_Truth_Answer":"Site Visits are one of the components of IFC's Investment Portfolio Management, as shown in Figure 9.",
+    "Page_Number":"12",
+    "Context_Content_Type":"image",
+    "answer":"One documented component of IFC's Investment Portfolio Management process is \"Site Visits.\" Other components include \"E&S Performance Assessment,\" \"Equity Analysis,\" and \"Stress Tests.\"",
+    "contexts":[
+      "Document 0, Page 11 (score: 17.7310)",
+      "Document 0, Page 32 (score: 16.5939)",
+      "Document 0, Page 12 (score: 16.4548)",
+      "Document 0, Page 15 (score: 16.3160)",
+      "Document 0, Page 1 (score: 16.2222)"
+    ]
+  },
+  {
+    "Question":"How many Long-Term Finance (LTF) projects were supported by IFC's Own Account investments in FY24?",
+    "Ground_Truth_Context":"Own Account investments supported 365 LTF projects in FY24 (325 in FY23).",
+    "Ground_Truth_Answer":"IFC's Own Account investments supported 365 LTF projects in FY24.",
+    "Page_Number":"13",
+    "Context_Content_Type":"text",
+    "answer":"This information is absent from the provided context. The report provides financial commitments in USD millions for Long-Term Finance Own Account, but not the number of projects.",
+    "contexts":[
+      "Document 0, Page 12 (score: 22.6696)",
+      "Document 0, Page 13 (score: 20.6129)",
+      "Document 0, Page 5 (score: 19.6829)",
+      "Document 0, Page 9 (score: 18.9129)",
+      "Document 0, Page 81 (score: 17.8065)"
+    ]
+  },
+  {
+    "Question":"What was the variance in value for \"Equity investments\" under Long-Term Finance Own Account Commitments between the fiscal years 2023 and 2024?",
+    "Ground_Truth_Context":"From the 'Long-Term Finance and Short-Term Finance Commitments' data: \"Equity investments\", \"VARIANCE\", \"(39)\"",
+    "Ground_Truth_Answer":"The variance in Equity investments under Long-Term Finance Own Account Commitments between FY23 and FY24 was $(39) million.",
+    "Page_Number":"14",
+    "Context_Content_Type":"table",
+    "answer":"The variance in value for \"Equity investments\" under Long-Term Finance Own Account Commitments between the fiscal years 2023 and 2024 was ($39) million.",
+    "contexts":[
+      "Document 0, Page 13 (score: 29.7292)",
+      "Document 0, Page 119 (score: 26.4019)",
+      "Document 0, Page 43 (score: 25.2122)",
+      "Document 0, Page 3 (score: 24.8290)",
+      "Document 0, Page 104 (score: 24.7940)"
+    ]
+  },
+  {
+    "Question":"What percentage of IFC's Total Disbursed Investment Portfolio did \"Equity investments\" account for in 2023?",
+    "Ground_Truth_Context":"From the 'Disbursed Investment Portfolio' data: \"Equity investments\", \"AS A % OF TOTAL\", \"20%\" for 2023.",
+    "Ground_Truth_Answer":"In 2023, Equity investments represented 20% of the Total Disbursed Investment Portfolio.",
+    "Page_Number":"15",
+    "Context_Content_Type":"table",
+    "answer":"In 2023, \"Equity investments\" accounted for 20% of IFC's Total Disbursed Investment Portfolio.",
+    "contexts":[
+      "Document 0, Page 14 (score: 23.9494)",
+      "Document 0, Page 13 (score: 23.2613)",
+      "Document 0, Page 15 (score: 23.2322)",
+      "Document 0, Page 17 (score: 22.5583)",
+      "Document 0, Page 34 (score: 22.1873)"
+    ]
+  },
+  {
+    "Question":"What was the total disbursed investment portfolio for the Africa region as of June 30, 2024?",
+    "Ground_Truth_Context":"Visual data from Figure 10 (Disbursed Investment Portfolio Distribution by Region) shows \"Africa\" at \"12.1\" for FY24. Text refers to this figure for distribution.",
+    "Ground_Truth_Answer":"The disbursed investment portfolio for Africa as of June 30, 2024, was $12.1 billion.",
+    "Page_Number":"15",
+    "Context_Content_Type":"combination",
+    "answer":"As of June 30, 2024, the total disbursed investment portfolio for the Africa region was $12.1 billion.",
+    "contexts":[
+      "Document 0, Page 14 (score: 23.8179)",
+      "Document 0, Page 142 (score: 22.6514)",
+      "Document 0, Page 86 (score: 21.5821)",
+      "Document 0, Page 97 (score: 21.1349)",
+      "Document 0, Page 103 (score: 20.7675)"
+    ]
+  },
+  {
+    "Question":"Which industry sector within IFC's portfolio had disbursed investments amounting to $2,332 million in 2024?",
+    "Ground_Truth_Context":"From the 'Disbursed Investment Portfolio Distribution by Industry Sector' data: \"Transportation and Warehousing\", \"$2,332\" for 2024.",
+    "Ground_Truth_Answer":"The \"Transportation and Warehousing\" sector had disbursed investments of $2,332 million in 2024.",
+    "Page_Number":"16",
+    "Context_Content_Type":"table",
+    "answer":"In 2024, the Transportation and Warehousing industry sector within IFC's portfolio had disbursed investments amounting to $2,332 million.",
+    "contexts":[
+      "Document 0, Page 15 (score: 22.4336)",
+      "Document 0, Page 13 (score: 20.3450)",
+      "Document 0, Page 14 (score: 20.1238)",
+      "Document 0, Page 8 (score: 20.0268)",
+      "Document 0, Page 88 (score: 19.9527)"
+    ]
+  },
+  {
+    "Question":"What was the carrying value of IFC's total loan portfolio as of the end of June 2024?",
+    "Ground_Truth_Context":"Visual data from Figure 11 (Carrying Value of Loan Portfolio) showing the final bar \"June 2024\" at \"36,437\".",
+    "Ground_Truth_Answer":"The carrying value of IFC's loan portfolio as of June 30, 2024, was $36,437 million.",
+    "Page_Number":"17",
+    "Context_Content_Type":"image",
+    "answer":"As of the end of June 2024, the carrying value of IFC's total loan portfolio was $36,437 million (or $36.4 billion).",
+    "contexts":[
+      "Document 0, Page 16 (score: 24.1820)",
+      "Document 0, Page 15 (score: 22.9130)",
+      "Document 0, Page 17 (score: 22.1510)",
+      "Document 0, Page 86 (score: 21.7494)",
+      "Document 0, Page 84 (score: 21.6487)"
+    ]
+  },
+  {
+    "Question":"What was the predominant currency in IFC's disbursed loan portfolio as of June 30, 2024, and what was its value?",
+    "Ground_Truth_Context":"Visual data from Figure 12 (Currency Composition of Disbursed Loan Portfolio) showing \"U.S. dollar\" as the largest bar with a value of 25.2.",
+    "Ground_Truth_Answer":"The U.S. dollar was the largest currency component of the disbursed loan portfolio as of June 30, 2024, at $25.2 billion.",
+    "Page_Number":"17",
+    "Context_Content_Type":"image",
+    "answer":"As of June 30, 2024, the predominant currency in IFC's disbursed loan portfolio was the U.S. dollar, with a value of $25.2 billion. This represented 67 percent of the portfolio.",
+    "contexts":[
+      "Document 0, Page 16 (score: 27.7505)",
+      "Document 0, Page 86 (score: 26.9769)",
+      "Document 0, Page 88 (score: 25.2095)",
+      "Document 0, Page 23 (score: 24.8902)",
+      "Document 0, Page 104 (score: 24.8819)"
+    ]
+  },
+  {
+    "Question":"What was the main reason for the change in the carrying value of IFC's equity investment portfolio from June 2023 to June 2024?",
+    "Ground_Truth_Context":"The increase was mainly due to net purchases (purchases net of sales).",
+    "Ground_Truth_Answer":"The increase in the carrying value of IFC's equity investment portfolio as of June 30, 2024, was mainly due to net purchases (purchases net of sales).",
+    "Page_Number":"18",
+    "Context_Content_Type":"text",
+    "answer":"The main reason for the change in the carrying value of IFC's equity investment portfolio from June 2023 to June 2024 was mainly due to net purchases (purchases net of sales).",
+    "contexts":[
+      "Document 0, Page 17 (score: 30.7252)",
+      "Document 0, Page 16 (score: 28.0586)",
+      "Document 0, Page 15 (score: 27.6572)",
+      "Document 0, Page 5 (score: 26.9854)",
+      "Document 0, Page 130 (score: 26.9149)"
+    ]
+  },
+  {
+    "Question":"How many global investors had pledged funds to the Managed Co-Lending Portfolio Program (MCPP) by June 30, 2024, and what was their total pledged amount?",
+    "Ground_Truth_Context":"As of June 30, 2024, seventeen global investors have pledged $16.2 billion to the MCPP, a $3.5 billion increase from the $12.7 billion as of June 30, 2023...",
+    "Ground_Truth_Answer":"As of June 30, 2024, seventeen global investors had pledged $16.2 billion to the MCPP.",
+    "Page_Number":"19",
+    "Context_Content_Type":"text",
+    "answer":"As of June 30, 2024, seventeen global investors had pledged $16.2 billion to the Managed Co-Lending Portfolio Program (MCPP).",
+    "contexts":[
+      "Document 0, Page 18 (score: 33.2166)",
+      "Document 0, Page 4 (score: 29.9274)",
+      "Document 0, Page 46 (score: 29.0556)",
+      "Document 0, Page 81 (score: 28.2400)",
+      "Document 0, Page 23 (score: 26.7102)"
+    ]
+  },
+  {
+    "Question":"What is IFC's reported ownership interest in the \"IFC Financial Institutions Growth Fund, LP\"?",
+    "Ground_Truth_Context":"From a table on IFC-Managed Funds: \"IFC Financial Institutions Growth Fund, LP\", \"30%\"",
+    "Ground_Truth_Answer":"IFC's ownership interest in the \"IFC Financial Institutions Growth Fund, LP\" was 30%.",
+    "Page_Number":"19",
+    "Context_Content_Type":"table",
+    "answer":"IFC's reported ownership interest in the \"IFC Financial Institutions Growth Fund, LP\" is 13%.",
+    "contexts":[
+      "Document 0, Page 81 (score: 20.9967)",
+      "Document 0, Page 19 (score: 19.3215)",
+      "Document 0, Page 9 (score: 17.9466)",
+      "Document 0, Page 34 (score: 17.6487)",
+      "Document 0, Page 7 (score: 17.4637)"
+    ]
+  },
+  {
+    "Question":"What amount of funds did IFC contribute since inception to the \"IFC Global Infrastructure Fund, LP\"?",
+    "Ground_Truth_Context":"From the 'AMC Funds' data: \"IFC Global Infrastructure Fund, LP\", \"FROM IFC\", \"$200\"",
+    "Ground_Truth_Answer":"The total funds raised since inception from IFC for the \"IFC Global Infrastructure Fund, LP\" were $200 million.",
+    "Page_Number":"20",
+    "Context_Content_Type":"table",
+    "answer":"Since inception, IFC contributed $1,200 million (US$) to the \"IFC Global Infrastructure Fund, LP\".",
+    "contexts":[
+      "Document 0, Page 81 (score: 19.5857)",
+      "Document 0, Page 19 (score: 18.7889)",
+      "Document 0, Page 4 (score: 18.1346)",
+      "Document 0, Page 34 (score: 16.9211)",
+      "Document 0, Page 7 (score: 16.8476)"
+    ]
+  },
+  {
+    "Question":"What was the reported Income available for designation in FY24, and what textual explanation is provided for any updates to its calculation in that year?",
+    "Ground_Truth_Context":"Data for \"Income available for designation (Section II)\": \"$1,558\" (FY24).\\nText: \"In FY24, IFC updated the calculation of Income Available for Designations to exclude income from Post-retirement Contribution Reserve Fund (PCRF), aligning it with its intended use for post-retirement contributions.\"",
+    "Ground_Truth_Answer":"In FY24, the Income available for designation was $1,558 million. The calculation was updated in FY24 to exclude income from the Post-retirement Contribution Reserve Fund (PCRF).",
+    "Page_Number":"4; 8",
+    "Context_Content_Type":"combination (table and text)",
+    "answer":"In FY24, the reported Income available for designation was $1,558 million.\n\nFor FY24, IFC updated the calculation of Income Available for Designations to exclude income from the Post-retirement Contribution Reserve Fund (PCRF). This change was approved by the Board in June 2024 and is effective from FY24, aligning the calculation with the intended use for post-retirement contributions.",
+    "contexts":[
+      "Document 0, Page 26 (score: 24.5356)",
+      "Document 0, Page 3 (score: 23.8308)",
+      "Document 0, Page 53 (score: 23.0089)",
+      "Document 0, Page 7 (score: 22.0045)",
+      "Document 0, Page 5 (score: 21.5411)"
+    ]
+  },
+  {
+    "Question":"What was IFC's outstanding borrowing amount as of June 30, 2024, and what primary reason is textually cited for its change from the previous year?",
+    "Ground_Truth_Context":"Visual data from Figure 6 showing Borrowings at approx. $55.8 billion for June 24.\\nText: \"Borrowings outstanding (including fair value adjustments) increased by $3.4 billion from $52.4 billion as of June 30, 2023 to $55.8 billion as of June 30, 2024, mainly due to net new issuances of $3.7 billion.\"",
+    "Ground_Truth_Answer":"As of June 30, 2024, borrowings outstanding were $55.8 billion. This was an increase from June 30, 2023, mainly due to net new issuances of $3.7 billion.",
+    "Page_Number":"7",
+    "Context_Content_Type":"combination (image and text)",
+    "answer":"As of June 30, 2024, IFC's total outstanding borrowing amount was $55,755 million. The primary reason textually cited for its change from the previous year was mainly due to net new issuances.",
+    "contexts":[
+      "Document 0, Page 24 (score: 28.6466)",
+      "Document 0, Page 46 (score: 28.6132)",
+      "Document 0, Page 43 (score: 28.1004)",
+      "Document 0, Page 81 (score: 27.9788)",
+      "Document 0, Page 6 (score: 27.5016)"
+    ]
+  },
+  {
+    "Question":"What is the core mission of the International Finance Corporation, and what are its main types of investment products?",
+    "Ground_Truth_Context":"Text from Executive Summary: \"IFC's mission as one of the WBG entities-is to end extreme poverty and boost shared prosperity on a livable planet.\"\\nText from Overview: \"IFC's principal investment products are loans, equity investments, debt securities and guarantees.\"",
+    "Ground_Truth_Answer":"IFC's mission is to end extreme poverty and boost shared prosperity on a livable planet. Its principal investment products are loans, equity investments, debt securities, and guarantees.",
+    "Page_Number":"5; 8",
+    "Context_Content_Type":"text (multi-page)",
+    "answer":"The core mission of the International Finance Corporation is to invest in productive private enterprises in its developing member countries. Its main types of investment products include loans, equity investments, debt securities, trade and commodity finance, guarantees and partial credit guarantees, securitizations, client risk management services, blended finance, and mobilization products.",
+    "contexts":[
+      "Document 0, Page 9 (score: 19.9516)",
+      "Document 0, Page 146 (score: 19.4059)",
+      "Document 0, Page 85 (score: 19.1555)",
+      "Document 0, Page 128 (score: 19.0598)",
+      "Document 0, Page 68 (score: 18.7779)"
+    ]
+  },
+  {
+    "Question":"How does IFC define \"Capital Available\" for the purpose of its Capital Utilization Ratio calculations?",
+    "Ground_Truth_Context":"Data for \"Capital Availabled\": \"$ 36.6\" (for 2024)\\nText from footnote d: \"d. Capital Available: Resources available to absorb potential losses, calculated as: IFC's balance sheets capital minus designated retained earnings minus Pension surplus of each pension plan minus PCRF assets.\"",
+    "Ground_Truth_Answer":"Capital Available refers to resources available to absorb potential losses, calculated as IFC's balance sheet capital minus designated retained earnings, minus the pension surplus of each pension plan, minus PCRF assets.",
+    "Page_Number":"9",
+    "Context_Content_Type":"combination (table and text)",
+    "answer":"IFC defines \"Capital Available\" as resources available to absorb potential losses under its economic capital framework. This is calculated as IFC\u2019s balance sheets capital minus designated retained earnings, minus pension surplus of each pension plan, and minus PCRF assets.",
+    "contexts":[
+      "Document 0, Page 53 (score: 20.9491)",
+      "Document 0, Page 6 (score: 20.0035)",
+      "Document 0, Page 8 (score: 19.1791)",
+      "Document 0, Page 3 (score: 16.8636)",
+      "Document 0, Page 35 (score: 16.4720)"
+    ]
+  },
+  {
+    "Question":"Following the commitment and disbursement stages in IFC's Investment Project Cycle, what supervisory actions does IFC undertake as described in its Client Services section?",
+    "Ground_Truth_Context":"Visual data from Figure 8 showing \"Project Management\" after \"Disbursement\".\\nText: \"IFC supervises its investments by closely monitoring project performance and ensuring compliance with contractual obligations and IFC's internal policies and procedures.\"",
+    "Ground_Truth_Answer":"After commitment and disbursement, as indicated by the \"Project Management\" stage in Figure 8, IFC supervises its investments by closely monitoring project performance and ensuring compliance with contractual obligations and its internal policies and procedures.",
+    "Page_Number":"10",
+    "Context_Content_Type":"combination (image and text)",
+    "answer":"Following the commitment and disbursement stages, IFC undertakes supervisory actions described under Client Services. These include combining portfolio analytics with sector expertise, conducting stress tests, and at the project level, monitoring investment performance and compliance with investment agreements. IFC also performs site visits, actively engages with sponsors and government officials, monitors clients' environmental and social performance, and assesses its equity portfolio on an ongoing basis.",
+    "contexts":[
+      "Document 0, Page 9 (score: 25.2399)",
+      "Document 0, Page 12 (score: 20.8375)",
+      "Document 0, Page 5 (score: 20.1296)",
+      "Document 0, Page 10 (score: 20.0307)",
+      "Document 0, Page 32 (score: 19.9884)"
+    ]
+  },
+  {
+    "Question":"What were IFC's \"Total Long-Term Finance Own Account Commitments\" in FY24, and what was the corresponding \"Total disbursed investment portfolio\" for the Africa region as of June 30, 2024, based on investment portfolio details?",
+    "Ground_Truth_Context":"Data for \"Total Long-Term Finance Own Account Commitments\": \"$16,677\" (FY24)\\nData from Investment Portfolio for \"Total Africa\": (sum of Loans, Equity investments, Debt securities for Africa in FY24) = \"$12,080\"",
+    "Ground_Truth_Answer":"Total Long-Term Finance Own Account Commitments in FY24 were $16,677 million. The total disbursed investment portfolio for Africa as of June 30, 2024, was $12,080 million.",
+    "Page_Number":"14; 86",
+    "Context_Content_Type":"table (multi-page)",
+    "answer":"IFC's \"Total Long-Term Finance Own Account Commitments\" in FY24 were $21,458 million. The corresponding \"Total disbursed investment portfolio\" for the Africa region as of June 30, 2024, was $12.1 billion.",
+    "contexts":[
+      "Document 0, Page 13 (score: 37.8490)",
+      "Document 0, Page 14 (score: 36.9156)",
+      "Document 0, Page 86 (score: 35.8654)",
+      "Document 0, Page 142 (score: 35.8372)",
+      "Document 0, Page 5 (score: 34.5847)"
+    ]
+  },
+  {
+    "Question":"What was IFC's Net Income for FY24, and what were the main drivers identified in the Executive Summary for its increase from FY23?",
+    "Ground_Truth_Context":"Text: \"IFC's net income was $1.5 billion in FY24...\" and \"The increase in Net Income and Income Available for Designations was mainly driven by higher treasury income and strong net interest income on loans and debt securities in FY24.\"\\nData for \"Net income (loss) (Section VIII)\":\"$ 1,485\" (FY24)\\nVisual data from Figure 1 showing Net Income for FY24 at 1,485.",
+    "Ground_Truth_Answer":"IFC's Net Income for FY24 was $1,485 million (or $1.5 billion). The increase compared to FY23 was mainly driven by higher treasury income and strong net interest income on loans and debt securities in FY24.",
+    "Page_Number":"4; 5; 6",
+    "Context_Content_Type":"combination (text",
+    "answer":"IFC's Net Income for FY24 was $1.5 billion. The main drivers for its increase from FY23, identified in the Executive Summary, were higher treasury income and strong net interest income on loans and debt securities in FY24.",
+    "contexts":[
+      "Document 0, Page 43 (score: 25.0523)",
+      "Document 0, Page 4 (score: 24.9184)",
+      "Document 0, Page 24 (score: 24.4801)",
+      "Document 0, Page 5 (score: 24.1453)",
+      "Document 0, Page 6 (score: 23.5110)"
+    ]
+  }
+]

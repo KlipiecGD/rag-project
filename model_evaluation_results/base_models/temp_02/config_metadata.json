@@ -1,0 +1,276 @@
+{
+  "timestamp": "20251123_113212",
+  "total_configurations": 12,
+  "dataset_path": "./documents/RAG_evaluation_dataset.csv",
+  "document_path": "/Users/klipiec/Desktop/Internship/projects/rag/documents/ifc-annual-report-2024-financials.pdf",
+  "rag_model": "gemini-2.5-flash",
+  "embedding_model": "gemini-embedding-001",
+  "temperature": 0.2,
+  "max_output_tokens": 3000,
+  "component_options": {
+    "loader": [
+      {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      }
+    ],
+    "splitter": [
+      {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      }
+    ],
+    "retriever": [
+      {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      }
+    ],
+    "final_k": [
+      3,
+      5
+    ],
+    "initial_k": [
+      20,
+      30
+    ]
+  },
+  "configurations": [
+    {
+      "id": 1,
+      "name": "config_001_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 3,
+      "initial_k": null,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + SimpleRetriever (k=3)"
+    },
+    {
+      "id": 2,
+      "name": "config_002_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 5,
+      "initial_k": null,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + SimpleRetriever (k=5)"
+    },
+    {
+      "id": 3,
+      "name": "config_003_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 3,
+      "initial_k": 20,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=20, final_k=3)"
+    },
+    {
+      "id": 4,
+      "name": "config_004_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 3,
+      "initial_k": 30,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=30, final_k=3)"
+    },
+    {
+      "id": 5,
+      "name": "config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 5,
+      "initial_k": 20,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=20, final_k=5)"
+    },
+    {
+      "id": 6,
+      "name": "config_006_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "recursive",
+        "name": "RecursiveCharacterTextSplitter"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 5,
+      "initial_k": 30,
+      "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=30, final_k=5)"
+    },
+    {
+      "id": 7,
+      "name": "config_007_PDFMiner_SemanticChunker_SimpleRetriever_k3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 3,
+      "initial_k": null,
+      "description": "PDFMiner + SemanticChunker + SimpleRetriever (k=3)"
+    },
+    {
+      "id": 8,
+      "name": "config_008_PDFMiner_SemanticChunker_SimpleRetriever_k5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 5,
+      "initial_k": null,
+      "description": "PDFMiner + SemanticChunker + SimpleRetriever (k=5)"
+    },
+    {
+      "id": 9,
+      "name": "config_009_PDFMiner_SemanticChunker_RerankerRetriever_init20_final3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 3,
+      "initial_k": 20,
+      "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=20, final_k=3)"
+    },
+    {
+      "id": 10,
+      "name": "config_010_PDFMiner_SemanticChunker_RerankerRetriever_init30_final3",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 3,
+      "initial_k": 30,
+      "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=30, final_k=3)"
+    },
+    {
+      "id": 11,
+      "name": "config_011_PDFMiner_SemanticChunker_RerankerRetriever_init20_final5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 5,
+      "initial_k": 20,
+      "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=20, final_k=5)"
+    },
+    {
+      "id": 12,
+      "name": "config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5",
+      "loader": {
+        "type": "pdfminer",
+        "name": "PDFMiner"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "reranker",
+        "name": "RerankerRetriever"
+      },
+      "final_k": 5,
+      "initial_k": 30,
+      "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=30, final_k=5)"
+    }
+  ]
+}

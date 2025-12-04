@@ -1,0 +1,29 @@
+{
+  "timestamp": "20251130_183552",
+  "evaluation_type": "multimodal_faiss_simple_k5",
+  "configurations": [
+    {
+      "id": 1,
+      "name": "multimodal_faiss_simple_k5",
+      "loader": {
+        "type": "pymupdf",
+        "name": "PyMuPDF"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 5,
+      "initial_k": null,
+      "description": "Multimodal: FAISS + SimpleRetriever (k=5)",
+      "vector_store": {
+        "persist_directory": "./faiss_multimodal_db",
+        "index_name": "index"
+      }
+    }
+  ]
+}

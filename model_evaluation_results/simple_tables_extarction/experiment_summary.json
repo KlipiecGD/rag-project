@@ -1,0 +1,65 @@
+[
+  {
+    "table_format": "CSV",
+    "config_name": "semantic_simple_k5_CSV",
+    "num_samples": 34,
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9632352941176471,
+        "std": 0.17551172952662178
+      },
+      "answer_relevancy": {
+        "mean": 0.7961528691506581,
+        "std": 0.2537062093683407
+      },
+      "context_recall": {
+        "mean": 0.7794117647058824,
+        "std": 0.41178062103187585
+      }
+    },
+    "final_score": 0.7861082064837926,
+    "status": "success"
+  },
+  {
+    "table_format": "Markdown",
+    "config_name": "semantic_simple_k5_Markdown",
+    "num_samples": 34,
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9142156862745099,
+        "std": 0.2516655747163806
+      },
+      "answer_relevancy": {
+        "mean": 0.8189208449400199,
+        "std": 0.21225838983616943
+      },
+      "context_recall": {
+        "mean": 0.8088235294117647,
+        "std": 0.38953557977986875
+      }
+    },
+    "final_score": 0.8128624556230668,
+    "status": "success"
+  },
+  {
+    "table_format": "HTML",
+    "config_name": "semantic_simple_k5_HTML",
+    "num_samples": 34,
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9831932773109244,
+        "std": 0.09799919151000505
+      },
+      "answer_relevancy": {
+        "mean": 0.8430420182997936,
+        "std": 0.15507047020376608
+      },
+      "context_recall": {
+        "mean": 0.8088235294117647,
+        "std": 0.38953557977986875
+      }
+    },
+    "final_score": 0.8225109249669763,
+    "status": "success"
+  }
+]

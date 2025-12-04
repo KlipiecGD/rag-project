@@ -1,0 +1,29 @@
+# Environments & Secrets
+.env
+.venv
+venv/
+
+# Python & Cache 
+__pycache__/
+
+# Data & Vector Stores 
+chromadb/
+chroma*/
+qdrant_*
+faiss_*
+*vector_stores/
+.DS_Store
+
+# Heavy model weights and evaluation outputs
+model_cache/
+evaluation_results/
+*ragas_datasets/
+*.pkl
+
+# Jupyter notebooks and linter caches
+*.ipynb
+.ruff.toml
+.ruff_cache/
+
+# Local files
+knowledge/

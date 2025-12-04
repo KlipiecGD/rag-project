@@ -1,0 +1,36 @@
+{
+  "timestamp": "20251130_144700",
+  "evaluation_type": "multimodal_simple_retriever_k5",
+  "total_configurations": 1,
+  "dataset_path": "./documents/RAG_evaluation_dataset.csv",
+  "document_path": "/Users/klipiec/Desktop/Internship/projects/rag/documents/ifc-annual-report-2024-financials.pdf",
+  "rag_model": "gemini-2.5-flash",
+  "embedding_model": "gemini-embedding-001",
+  "temperature": 0.0,
+  "max_output_tokens": 3000,
+  "configurations": [
+    {
+      "id": 1,
+      "name": "multimodal_pymupdf_semantic_simple_k5",
+      "loader": {
+        "type": "pymupdf",
+        "name": "PyMuPDF"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 5,
+      "initial_k": null,
+      "description": "Multimodal: PyMuPDF + SemanticChunker + SimpleRetriever (k=5)",
+      "vector_store": {
+        "collection_name": "ifc_annual_report_2024_multimodal_new2",
+        "persist_directory": "./chroma_multimodal_new2"
+      }
+    }
+  ]
+}

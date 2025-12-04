@@ -1,0 +1,29 @@
+{
+  "timestamp": "20251130_180156",
+  "evaluation_type": "multimodal_qdrant_simple_k5",
+  "configurations": [
+    {
+      "id": 1,
+      "name": "multimodal_qdrant_simple_k5",
+      "loader": {
+        "type": "pymupdf",
+        "name": "PyMuPDF"
+      },
+      "splitter": {
+        "type": "semantic",
+        "name": "SemanticChunker"
+      },
+      "retriever": {
+        "type": "basic",
+        "name": "SimpleRetriever"
+      },
+      "final_k": 5,
+      "initial_k": null,
+      "description": "Multimodal: Qdrant + SimpleRetriever (k=5)",
+      "vector_store": {
+        "collection_name": "ifc_annual_report_2024_multimodal_qdrant",
+        "persist_directory": "./qdrant_multimodal_db"
+      }
+    }
+  ]
+}

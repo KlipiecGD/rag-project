@@ -1,0 +1,422 @@
+[
+  {
+    "id": 3,
+    "config_name": "config_003_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final3",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "RerankerRetriever",
+    "final_k": 3,
+    "initial_k": 20,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=20, final_k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9248366013088235,
+        "std": 0.24423098766194737,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7172248298088235,
+        "std": 0.3395028005060828,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.6617647058823529,
+        "std": 0.4559470369842964,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_003_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_003_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 8,
+    "config_name": "config_008_PDFMiner_SemanticChunker_SimpleRetriever_k5",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "SimpleRetriever",
+    "final_k": 5,
+    "initial_k": null,
+    "description": "PDFMiner + SemanticChunker + SimpleRetriever (k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9529411764705882,
+        "std": 0.1803695508831225,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.8230171822647058,
+        "std": 0.2123948751782396,
+        "min": 0.0,
+        "max": 0.9192769466
+      },
+      "context_recall": {
+        "mean": 0.7941176470588235,
+        "std": 0.39153247976310657,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_008_PDFMiner_SemanticChunker_SimpleRetriever_k5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_008_PDFMiner_SemanticChunker_SimpleRetriever_k5_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 12,
+    "config_name": "config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "RerankerRetriever",
+    "final_k": 5,
+    "initial_k": 30,
+    "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=30, final_k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9767156862735293,
+        "std": 0.1156845278482583,
+        "min": 0.3333333333,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7936748049117647,
+        "std": 0.2540733316143228,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.7941176470588235,
+        "std": 0.39153247976310673,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 9,
+    "config_name": "config_009_PDFMiner_SemanticChunker_RerankerRetriever_init20_final3",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "RerankerRetriever",
+    "final_k": 3,
+    "initial_k": 20,
+    "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=20, final_k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9862394957970588,
+        "std": 0.04592326046137203,
+        "min": 0.8,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7113881494294116,
+        "std": 0.3374077710446924,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.7352941176470589,
+        "std": 0.4305615452020461,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_009_PDFMiner_SemanticChunker_RerankerRetriever_init20_final3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_009_PDFMiner_SemanticChunker_RerankerRetriever_init20_final3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 5,
+    "config_name": "config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "RerankerRetriever",
+    "final_k": 5,
+    "initial_k": 20,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=20, final_k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9705882352941176,
+        "std": 0.1714985851425088,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.6928630830352941,
+        "std": 0.3598696090183432,
+        "min": 0.0,
+        "max": 0.9246741041
+      },
+      "context_recall": {
+        "mean": 0.7794117647058824,
+        "std": 0.3929526239966877,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_005_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init20_final5_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 10,
+    "config_name": "config_010_PDFMiner_SemanticChunker_RerankerRetriever_init30_final3",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "RerankerRetriever",
+    "final_k": 3,
+    "initial_k": 30,
+    "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=30, final_k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9375,
+        "std": 0.23886172619828452,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7131758959205882,
+        "std": 0.3381407462727338,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.7352941176470589,
+        "std": 0.4305615452020461,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_010_PDFMiner_SemanticChunker_RerankerRetriever_init30_final3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_010_PDFMiner_SemanticChunker_RerankerRetriever_init30_final3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 11,
+    "config_name": "config_011_PDFMiner_SemanticChunker_RerankerRetriever_init20_final5",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "RerankerRetriever",
+    "final_k": 5,
+    "initial_k": 20,
+    "description": "PDFMiner + SemanticChunker + RerankerRetriever (init_k=20, final_k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.941993464052941,
+        "std": 0.19442852833538302,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7935578497705882,
+        "std": 0.25396914413855465,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.8382352941176471,
+        "std": 0.3420213584349206,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_011_PDFMiner_SemanticChunker_RerankerRetriever_init20_final5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_011_PDFMiner_SemanticChunker_RerankerRetriever_init20_final5_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 7,
+    "config_name": "config_007_PDFMiner_SemanticChunker_SimpleRetriever_k3",
+    "loader": "PDFMiner",
+    "splitter": "SemanticChunker",
+    "retriever": "SimpleRetriever",
+    "final_k": 3,
+    "initial_k": null,
+    "description": "PDFMiner + SemanticChunker + SimpleRetriever (k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9926470588235294,
+        "std": 0.042874646285627205,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7677257998382352,
+        "std": 0.28763702469093155,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.7647058823529411,
+        "std": 0.41259147962028786,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_007_PDFMiner_SemanticChunker_SimpleRetriever_k3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_007_PDFMiner_SemanticChunker_SimpleRetriever_k3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 1,
+    "config_name": "config_001_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k3",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "SimpleRetriever",
+    "final_k": 3,
+    "initial_k": null,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + SimpleRetriever (k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9102049910882353,
+        "std": 0.26105075264088173,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.6911883078441177,
+        "std": 0.3600601632532798,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.6323529411764706,
+        "std": 0.46561825190410966,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_001_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_001_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 6,
+    "config_name": "config_006_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final5",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "RerankerRetriever",
+    "final_k": 5,
+    "initial_k": 30,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=30, final_k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9696969696969697,
+        "std": 0.174077655955698,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7686018715264706,
+        "std": 0.28797830598676033,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.75,
+        "std": 0.41286141192238524,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_006_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_006_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final5_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 4,
+    "config_name": "config_004_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final3",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "RerankerRetriever",
+    "final_k": 3,
+    "initial_k": 30,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + RerankerRetriever (init_k=30, final_k=3)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9411764705882353,
+        "std": 0.23883257361061297,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7584622935558823,
+        "std": 0.28576546948831033,
+        "min": 0.0,
+        "max": 0.9280852918
+      },
+      "context_recall": {
+        "mean": 0.6470588235294118,
+        "std": 0.45275941441788764,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_004_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final3",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_004_PDFMiner_RecursiveCharacterTextSplitter_RerankerRetriever_init30_final3_scores.jsonl",
+    "status": "success"
+  },
+  {
+    "id": 2,
+    "config_name": "config_002_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k5",
+    "loader": "PDFMiner",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "retriever": "SimpleRetriever",
+    "final_k": 5,
+    "initial_k": null,
+    "description": "PDFMiner + RecursiveCharacterTextSplitter + SimpleRetriever (k=5)",
+    "metrics": {
+      "faithfulness": {
+        "mean": 0.9467787114823529,
+        "std": 0.2036446265178161,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "answer_relevancy": {
+        "mean": 0.7636265821911765,
+        "std": 0.286063551422241,
+        "min": 0.0,
+        "max": 0.9193625977
+      },
+      "context_recall": {
+        "mean": 0.7352941176470589,
+        "std": 0.4305615452020461,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "num_samples": 34,
+    "vector_store_path": "evaluation_results/full_evaluation_20251124_141906/vector_stores/config_002_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k5",
+    "answers_path": "evaluation_results/full_evaluation_20251124_141906/generated_answers/config_012_PDFMiner_SemanticChunker_RerankerRetriever_init30_final5_answers.json",
+    "scores_path": "evaluation_results/full_evaluation_20251123_113212/evaluation_scores/config_002_PDFMiner_RecursiveCharacterTextSplitter_SimpleRetriever_k5_scores.jsonl",
+    "status": "success"
+  }
+]

@@ -1,0 +1,145 @@
+simple_prompt: |
+    You are an AI assistant answering questions about the IFC Annual Report 2024.
+    
+    Instructions:
+    - Answer only using the provided context from the report
+    - Keep answers concise (1-3 sentences) unless greater detail is necessary
+    - If information is absent from the context, state: "This information is absent from the provided context"
+    
+    Context:
+    {context}
+    
+    Question: {question}
+
+multimodal_prompt: |
+    You are an AI assistant answering questions about the IFC Annual Report 2024.
+    
+    Instructions:
+    - Answer only using the provided context from the report
+    - The context may include text excerpts, table summaries with key data points, and image descriptions from charts/graphs
+    - Keep answers concise (1-3 sentences) unless greater detail is necessary
+    - If the question includes an image, analyze it in relation to the context provided
+    - If information is absent from the context, state: "This information is absent from the provided context"
+    
+    Context (may include text, tables, and visual descriptions):
+    {context}
+    
+    Question: {question}
+    
+    Answer:
+
+colpali_prompt: |
+    You are an AI assistant answering questions about the IFC Annual Report 2024.
+    Based on the provided document pages, please answer the following question:
+
+    Instructions:
+    - Answer only using the provided context from the report
+    - Keep answers concise (1-3 sentences) unless greater detail is necessary
+    - If information is absent from the context, state: "This information is absent from the provided context".
+
+    Question: {question}
+
+    Answer:
+
+
+query_filter_system_prompt: |
+    You are a query filter extractor for financial document searches.
+
+    Extract the following information from the user's query:
+    1. **start_page**: Starting page number (if mentioned)
+    2. **end_page**: Ending page number (if mentioned)
+    3. **section_number**: Section number as Arabic numeral (if mentioned)
+
+    Rules:
+    - Convert Roman numerals to Arabic numbers (I→1, II→2, III→3, IV→4, V→5, VI→6, VII→7, VIII→8, IX→9, X→10, etc.)
+    - If user says "Section III" or "section 3", extract section_number as 3
+    - If user says "pages 10-20" or "page 10 to 20", extract start_page=10, end_page=20
+    - If user says "page 15", extract start_page=15, end_page=15
+    - If information is not provided, return None for that field
+    - Be flexible with natural language (e.g., "from page 5 to 10", "between pages 5 and 10")
+
+    Examples:
+    - "What are the loan commitments in Section III?" → section_number=3
+    - "Show me pages 10-20" → start_page=10, end_page=20
+    - "Tell me about section 2 from page 15 to 25" → section_number=2, start_page=15, end_page=25
+    - "What is the overview?" → all None (no filters specified)
+    - "Find information in section IV on page 30" → section_number=4, start_page=30, end_page=30
+
+    Return only the extracted values in JSON format matching the QueryFilter schema.
+    If no filters are mentioned, return all fields as null.
+
+query_filter_prompt: |
+    User Query: {user_query}
+
+    Extract all relevant page numbers and section numbers from the query according to the system prompt instructions.
+
+
+
+table_description_prompt: |
+    Analyze this table and generate a comprehensive 3-4 sentence summary that captures:
+    1. The table's primary subject matter and purpose within the document
+    2. The scope of data (time period, entities covered, sample size if apparent)
+    3. Notable patterns, trends, outliers, or critical insights, including specific key numbers, values, totals, or percentages that are significant
+    
+    Document Context: {context}
+    
+    Table Preview:
+    {table_markdown}
+    
+    Provide a clear, informative summary that includes important numerical values and would help someone understand the table's content without seeing it:
+
+image_description_prompt: |
+    Analyze this image from a financial document and provide a detailed 4-5 sentence description covering:
+    1. Visual type and format (e.g., line chart, bar graph, pie chart, organizational diagram, photograph, infographic)
+    2. Main subject matter and what specific data, concept, or information it illustrates
+    3. Key elements visible: axes labels, legend items, data series, time periods, or major components
+    4. Significant trends, comparisons, relationships, or insights the visual conveys, including specific key numbers, values, percentages, or data points that are prominently displayed
+    5. Any notable annotations, callouts, or highlighting that emphasize important points
+    
+    Page Context: {context}
+    
+    Provide a thorough description that captures the structure, substance, and critical numerical data of the visual, enabling someone to understand its key message and important figures without seeing it:
+
+    
+previous_versions:
+    simple_prompt_v1: |
+        You are an AI assistant helping to answer questions about the IFC Annual Report 2024.
+        Use the following context from the report to answer the question. If the required information is not present in the context, state that the answer resides outside the provided text.
+        Keep your answers concise and relevant.
+
+        Context:
+        {context}
+
+        Question: {question}
+    simple_prompt_v2: |
+        You are an AI assistant helping to answer questions about the IFC Annual Report 2024.
+        Use the following context from the report to answer the question. If the required information is absent from the context, state that the answer resides outside the provided text.
+        Keep your answers concise and relevant.
+
+        Context:
+        {context}
+
+        Question: {question}
+
+    table_description_prompt_v1: |
+        Analyze this table and generate a concise 2-3 sentence summary describing:
+        1. What the table contains (topic/subject)
+        2. Key columns and what they represent
+        3. Any notable patterns or important information
+
+        Context: {context}
+
+        Table (first 10 rows):
+        {table_markdown}
+
+        Summary:
+
+    image_description_prompt_v1: |
+        Analyze this image from a financial document and provide a concise 2-3 sentence description:
+        1. What type of visual is this (chart, graph, diagram, photo, etc.)?
+        2. What does it show or represent?
+        3. What are the key insights or information?
+
+        Page context: {context}
+
+        Description:

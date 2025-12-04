@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "timestamp": "20251130_144700",
+    "evaluation_type": "multimodal_simple_retriever_k5",
+    "total_configurations": 1,
+    "dataset_path": "./documents/RAG_evaluation_dataset.csv",
+    "document_path": "/Users/klipiec/Desktop/Internship/projects/rag/documents/ifc-annual-report-2024-financials.pdf",
+    "rag_model": "gemini-2.5-flash",
+    "embedding_model": "gemini-embedding-001",
+    "temperature": 0.0,
+    "max_output_tokens": 3000,
+    "configurations": [
+      {
+        "id": 1,
+        "name": "multimodal_pymupdf_semantic_simple_k5",
+        "loader": {
+          "type": "pymupdf",
+          "name": "PyMuPDF"
+        },
+        "splitter": {
+          "type": "semantic",
+          "name": "SemanticChunker"
+        },
+        "retriever": {
+          "type": "basic",
+          "name": "SimpleRetriever"
+        },
+        "final_k": 5,
+        "initial_k": null,
+        "description": "Multimodal: PyMuPDF + SemanticChunker + SimpleRetriever (k=5)",
+        "vector_store": {
+          "collection_name": "ifc_annual_report_2024_multimodal_new2",
+          "persist_directory": "./chroma_multimodal_new2"
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": 1,
+      "config_name": "multimodal_pymupdf_semantic_simple_k5",
+      "loader": "PyMuPDF",
+      "splitter": "SemanticChunker",
+      "retriever": "SimpleRetriever",
+      "final_k": 5,
+      "initial_k": null,
+      "description": "Multimodal: PyMuPDF + SemanticChunker + SimpleRetriever (k=5)",
+      "vector_store": {
+        "collection_name": "ifc_annual_report_2024_multimodal_new2",
+        "persist_directory": "./chroma_multimodal_new2"
+      },
+      "document_count": 532,
+      "metrics": {
+        "faithfulness": {
+          "mean": 0.8970588235294118,
+          "std": 0.26277048236296924,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "answer_relevancy": {
+          "mean": 0.851568501268503,
+          "std": 0.1567418306487473,
+          "min": 0.0,
+          "max": 0.9280852917611443
+        },
+        "context_recall": {
+          "mean": 0.8235294117647058,
+          "std": 0.3668529748677804,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "num_samples": 34,
+      "answers_path": "evaluation_results/multimodal_simple_k5_20251130_144700/generated_answers/multimodal_pymupdf_semantic_simple_k5_answers.json",
+      "scores_path": "evaluation_results/multimodal_simple_k5_20251130_144700/evaluation_scores/multimodal_pymupdf_semantic_simple_k5_scores.jsonl",
+      "status": "success"
+    }
+  ],
+  "failed": [],
+  "summary_stats": {
+    "total_evaluated": 1,
+    "successful": 1,
+    "failed": 0
+  }
+}

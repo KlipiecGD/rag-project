@@ -1,0 +1,100 @@
+loader:
+  document_path: "/Users/klipiec/Desktop/Internship/projects/rag/documents/ifc-annual-report-2024-financials.pdf"
+  type: "pdfminer"  # Options: 'pypdf', 'pdfminer', 'pymupdf'
+  tables_format: "markdown"  # Options: 'markdown', 'csv', 'html' or None (only for 'pymupdf')
+  start_page: 0  # Default start page for filtering
+  end_page: 146  # Default end page for filtering
+
+splitter:
+  chunk_size: 1000
+  chunk_overlap: 200
+
+vector_store:
+  persist_directory: "./chroma_ifc_annual_report"
+  collection_name: "ifc_annual_report_2024"
+  batch_size: 250 # Default to 250 for Vertex AI limit
+  metadata_keys: ["section", "section_number", "page"]  # Keys to retain in metadata
+
+document_store:
+  redis_url: "redis://localhost:6379"
+  namespace: "langchain"
+  collection_name: "multimodal_rag_redis_with_images"
+  persist_directory: "./chroma_multimodal_redis_with_images"
+  images_directory: "./extracted_images"
+
+rag:
+  model:
+    name: "gemini-2.5-flash"
+    embedding_model: "gemini-embedding-001"
+    cross_encoder_model: "ms-marco-MiniLM-L-12-v2"  # For reranking
+    vision_model: "gemini-2.5-flash"  # For multimodal (tables/images) processing
+  retriever:
+    mode: "normal"  # Options: 'normal', 'rerank'
+    top_k: 5
+    top_k_initial: 20
+    top_n_final: 5
+  generator:
+    temperature: 0.0
+    max_output_tokens: 3000
+
+evaluation:
+  model:
+    name: "gemini-2.5-flash"
+    embedding_model: "gemini-embedding-001"
+  paths:
+    dataset_path: "./documents/RAG_evaluation_dataset.csv"
+    answers_path: "./documents/generated_answers.json"
+    evaluation_dataset_path: "./documents/ragas_evaluation_dataset"
+    results_path: "./documents/evaluation_results.jsonl"
+  generator:
+    temperature: 0
+    retriever_type: "reranker"  # Options: 'basic', 'reranker'
+
+multimodal:
+  tables:
+    context_chars: 300  # Number of context characters to include in the description 
+    table_format: "markdown"
+    num_rows: 30  # Default number of rows to include in the description
+    persist_directory: "./chroma_multimodal_with_tables"
+    collection_name: "ifc_annual_report_2024_multimodal_with_tables"
+  images:
+    context_chars: 300  # Number of context characters to include in the description
+    min_width: 100  # Minimum width to consider an image
+    min_height: 100  # Minimum height to consider an image
+    persist_directory: "./chroma_multimodal_with_tables_and_images"
+    collection_name: "ifc_annual_report_2024_multimodal_with_tables_and_images"
+
+colpali:
+  model_name: "vidore/colpali-v1.2"
+  collection_name: "colpali_embeddings_compressed"
+  vector_size: 128
+  batch_size: 4
+  pdf_directory: "./documents/"
+  vision_model: "gemini-2.5-flash"
+  qdrant_url: "http://localhost:6333"
+
+tracing:
+  timeout_seconds: 15
+  jailbreak_threshold: 0.5
+  match_weight: 0.3
+
+streaming:
+  default_stream_type: "char"  # Options: 'char', 'word', 'chunk', 'adaptive'
+  char:
+    delay: 0.02
+  word:
+    delay: 0.05
+  chunk:
+    delay: 0.03
+    chunk_size: 3
+  adaptive:
+    base_delay: 0.02
+    dot_delay_factor: 15
+    comma_delay_factor: 8
+    newline_delay_factor: 12
+    exclamation_delay_factor: 15
+    question_delay_factor: 15
+    semicolon_delay_factor: 10
+    colon_delay_factor: 10
+
+

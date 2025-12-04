@@ -1,0 +1,16 @@
+[
+  {
+    "config_name": "colpali_v1.3_k5",
+    "metrics": {
+      "answer_relevancy": {
+        "mean": 0.8497271982011289,
+        "std": 0.15716497122883613
+      },
+      "answer_similarity": {
+        "mean": 0.9134083325384031,
+        "std": 0.04541816741356792
+      }
+    },
+    "status": "success"
+  }
+]

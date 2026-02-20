@@ -13,9 +13,8 @@
 
 * **Why we chose it:** A high Faithfulness score confirms that the system is *actually using* the retrieved documents and not inventing facts. A low score indicates the LLM is making claims unsupported by the context, defeating the primary advantage of RAG.
 * **Calculation:** The score is calculated by identifying the claims in the response and checking how many of those claims can be inferred from the retrieved context.
-    $$
-    \text{Faithfulness Score} = \frac{\text{Number of claims in the response supported by the retrieved context}}{\text{Total number of claims in the response}}
-    $$
+
+  $$\text{Faithfulness Score} = \frac{\text{Number of claims in the response supported by the retrieved context}}{\text{Total number of claims in the response}}$$
 
 ---
 
@@ -30,9 +29,8 @@
 
 * **Why we chose it:** This metric directly evaluates the **effectiveness of the retrieval component**. If the key information is not retrieved (low Context Recall), the LLM cannot possibly generate a complete and correct answer, regardless of its generative capabilities. It acts as a necessary prerequisite for a high-quality answer.
 * **Calculation:** The LLM-based Ragas metric uses the ground truth reference answer to extract claims and then checks which of those claims are supported by the retrieved context.
-    $$
-    \text{Context Recall} = \frac{\text{Number of claims in the reference supported by the retrieved context}}{\text{Total number of claims in the reference}}
-    $$
+
+  $$\text{Context Recall} = \frac{\text{Number of claims in the reference supported by the retrieved context}}{\text{Total number of claims in the reference}}$$
 
 ---
 
@@ -47,9 +45,8 @@
 
 * **Why we chose it:** This metric evaluates the **user experience**. An answer can be perfectly factual (High Faithfulness) and based on fully retrieved context (High Context Recall), but still be considered a bad answer if it's too vague, incomplete, or contains excessive irrelevant details. This metric penalizes those shortcomings.
 * **Calculation:** The system reverse-engineers a set of artificial questions from the generated answer and calculates the average **cosine similarity** between the embeddings of these generated questions and the original user input.
-    $$
-    \text{Answer Relevancy} = \frac{1}{N} \sum_{i=1}^{N} \frac{E_{g_i} \cdot E_o}{\|E_{g_i}\| \|E_o\|}
-    $$
+
+  $$\text{Answer Relevancy} = \frac{1}{N} \sum_{i=1}^{N} \frac{E_{g_i} \cdot E_o}{\|E_{g_i}\| \|E_o\|}$$
     
 
 ---
@@ -149,19 +146,19 @@ The following tables summarize the evaluation results for different RAG configur
 
 ##### Final Score by Configuration
 
-![Final Score by Configuration](./model_evaluation_results/base_models/temp_00/plots/final_score_by_configuration.png)
+![Final Score by Configuration](../model_evaluation_results/base_models/temp_00/plots/final_score_by_configuration.png)
 
 ##### Average Faithfulness by Configuration
 
-![Average Faithfulness by Configuration](./model_evaluation_results/base_models/temp_00/plots/faithfulness_score_by_configuration.png)
+![Average Faithfulness by Configuration](../model_evaluation_results/base_models/temp_00/plots/faithfulness_score_by_configuration.png)
 
 ##### Average Answer Relevancy by Configuration
 
-![Average Answer Relevancy by Configuration](./model_evaluation_results/base_models/temp_00/plots/answer_relevancy_score_by_configuration.png)
+![Average Answer Relevancy by Configuration](../model_evaluation_results/base_models/temp_00/plots/answer_relevancy_score_by_configuration.png)
 
 ##### Average Context Recall by Configuration
 
-![Average Context Recall by Configuration](./model_evaluation_results/base_models/temp_00/plots/context_recall_score_by_configuration.png)
+![Average Context Recall by Configuration](../model_evaluation_results/base_models/temp_00/plots/context_recall_score_by_configuration.png)
 
 
 ### Results for Temperature = 0.2
@@ -184,19 +181,19 @@ The following tables summarize the evaluation results for different RAG configur
 
 ##### Final Score by Configuration
 
-![Final Score by Configuration](./model_evaluation_results/base_models/temp_02/plots/final_score_by_configuration.png)
+![Final Score by Configuration](../model_evaluation_results/base_models/temp_02/plots/final_score_by_configuration.png)
 
 ##### Average Faithfulness by Configuration
 
-![Average Faithfulness by Configuration](./model_evaluation_results/base_models/temp_02/plots/faithfulness_score_by_configuration.png)
+![Average Faithfulness by Configuration](../model_evaluation_results/base_models/temp_02/plots/faithfulness_score_by_configuration.png)
 
 ##### Average Answer Relevancy by Configuration
 
-![Average Answer Relevancy by Configuration](./model_evaluation_results/base_models/temp_02/plots/answer_relevancy_score_by_configuration.png)
+![Average Answer Relevancy by Configuration](../model_evaluation_results/base_models/temp_02/plots/answer_relevancy_score_by_configuration.png)
 
 ##### Average Context Recall by Configuration
 
-![Average Context Recall by Configuration](./model_evaluation_results/base_models/temp_02/plots/context_recall_score_by_configuration.png)
+![Average Context Recall by Configuration](../model_evaluation_results/base_models/temp_02/plots/context_recall_score_by_configuration.png)
 
 ## Summary of Model Comparisons
 
